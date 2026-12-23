@@ -8,15 +8,9 @@ Building clean, responsive web applications end-to-end — from server-rendered 
 
 <br />
 
-<a href="https://linkedin.com/in/satya-nikhil-lanka-1277143b0">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-</a>
-<a href="mailto:satyanikhillanka@gmail.com">
-  <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-</a>
-<a href="https://github.com/satyanikhillanka-yml?tab=repositories">
-  <img src="https://img.shields.io/badge/Projects-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
-</a>
+<a href="https://linkedin.com/in/satya-nikhil-lanka-1277143b0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:satyanikhillanka@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;
+<a href="https://github.com/satyanikhillanka-yml?tab=repositories"><img src="https://img.shields.io/badge/Projects-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
 
 </div>
 
@@ -40,7 +34,7 @@ I'm a **Computer Science undergraduate** focused on **full-stack web development
 <p align="center">
   <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
 
