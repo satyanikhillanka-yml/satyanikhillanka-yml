@@ -2,9 +2,9 @@
 
 # Satya Nikhil Lanka
 
-**Full-Stack Developer &nbsp;·&nbsp; CS Undergrad (Class of 2027) &nbsp;·&nbsp; Security-Minded Builder**
+**Full-Stack Developer &nbsp;·&nbsp; CS Undergrad (Class of 2027)**
 
-Building clean, responsive web applications end-to-end — from server-rendered backends to sharp user interfaces.
+Building clean, responsive web applications with simple, thoughtful interfaces.
 
 <br />
 
@@ -20,10 +20,10 @@ Building clean, responsive web applications end-to-end — from server-rendered 
 
 ### About Me
 
-I'm a **Computer Science undergraduate** focused on **full-stack web development**, with a background in **machine learning** and **cybersecurity fundamentals**. I enjoy turning ideas into reliable, well-structured software with clean interfaces and practical security baked in.
+I'm a **Computer Science undergraduate** focused on **full-stack web development**. I enjoy turning ideas into clean, responsive, and well-structured web applications.
 
 - **Currently building:** Web applications and developer tools using **Python**, **HTML**, **CSS**, and **JavaScript**
-- **Experience:** Full-Stack Development Intern (*Cognifyz*) · Former ML Intern (*Top Grade Innovation*)
+- **Experience:** Full-Stack Development Intern (*Cognifyz*)
 - **Exploring:** End-to-end full-stack development and clean UI design
 - **Open to:** Internships, collaborations, and web development projects
 
@@ -45,21 +45,9 @@ I'm a **Computer Science undergraduate** focused on **full-stack web development
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left"><a href="https://github.com/satyanikhillanka-yml/password-strength-checker">Password Strength Checker</a></h4>
-      <p>Interactive Python CLI that audits password strength across length, character diversity, and breach exposure using the Have I Been Pwned API with privacy-preserving <strong>k-Anonymity</strong>.</p>
-      <sub><code>Python</code> · <code>REST API</code> · <code>Security</code></sub>
-    </td>
-    <td width="50%" valign="top">
       <h4 align="left"><a href="https://github.com/satyanikhillanka-yml/personal-portfolio">Personal Portfolio</a></h4>
       <p>Responsive personal portfolio website designed to showcase projects, technical skills, and developer profile with clean layout and styling.</p>
       <sub><code>HTML5</code> · <code>CSS3</code> · <code>Responsive UI</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left"><a href="https://github.com/satyanikhillanka-yml/budatha">Budatha</a></h4>
-      <p>Front-end web project built with semantic HTML and custom styling, focused on clean structure and accessible presentation.</p>
-      <sub><code>HTML5</code> · <code>Web</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4 align="left">More Coming Soon</h4>
@@ -75,7 +63,6 @@ I'm a **Computer Science undergraduate** focused on **full-stack web development
 
 **Experience**
 - **Full-Stack Development Intern** · *Cognifyz* — Building web applications and strengthening full-stack fundamentals.
-- **Machine Learning Intern** · *Top Grade Innovation* — Built data processing pipelines and predictive models.
 
 **Certifications**
 - **Python Essentials 1** — Cisco Networking Academy & Python Institute
